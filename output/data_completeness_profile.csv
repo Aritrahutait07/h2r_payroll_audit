@@ -1,0 +1,14 @@
+column_name,dtype,total_rows,null_count,null_pct,unique_values,zero_value_count,negative_value_count,min_value,max_value
+fiscal_year,int64,1511,0,0.0,3,0,0,,
+department_code,str,1511,0,0.0,6,0,0,,
+department_name,str,1511,0,0.0,6,0,0,,
+organization_group,str,1511,0,0.0,3,0,0,,
+union_name,str,1511,0,0.0,1,0,0,,
+job_title,str,1511,0,0.0,8,0,0,,
+employee_id,str,1511,0,0.0,508,0,0,,
+employee_name,str,1511,0,0.0,508,0,0,,
+base_salary,float64,1511,0,0.0,1501,8,0,0.0,174829.16
+overtime_pay,float64,1511,0,0.0,1508,0,0,1745.19,247884.06
+other_pay,float64,1511,0,0.0,1499,8,0,0.0,94800.39
+total_benefits,float64,1511,0,0.0,508,0,0,4223.16,46142.11
+total_compensation,float64,1511,0,0.0,1508,0,0,9092.39,456251.44
